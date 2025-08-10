@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Size Comparison</title>
+</head>
+<body>
+    <header><h1>Size Comparison</h1>
+    <div class="button_container">
+                <button id="Charmander">
+                    <img src="./Images/CharmanderButton.svg" alt="Charmander" class="button_img">
+                </button>
+                <button id="Charizard">
+                   <img src="./Images/CharizardButton.svg" alt="Charizard" class="button_img">
+                </button>
+            </div>
+    </header>
+    <main>
+        <!-- Hero wrapper (doesnt make that much sense for only this, will make more sense later) -->
+        <section class="hero_container">
+            <!-- Wrapper for the actual component -->
+            <div class="size_comparison_container">
+                <!-- The scene for Size comparison -->
+                <div class="scene">
+                    <div class="comparison_wrapper">
+                    <!-- Pokemon container (needs its own container since its the element that will change + animation when the rest stay static) -->
+                    <div class="pokemon_container"></div>
+                    <!-- Holds the Ash image -->
+                    <div class="human_container">
+                        <img height="420px" src="./Images/Ash.svg" alt="Ash">
+                    </div>
+                    </div>
+                    <!-- Holds the ruler and all the ticks+labels -->
+                    <div class="ruler_container">
+                        <!-- The ruler itself -->
+                        <div class="ruler_main">
+                                <!-- Special needs ticks, needs special treatment -->
+                    <div class="special_tick_container">
+                            <h3>1.4 m</h3>
+                            <div class="special_tick_ash"></div>
+                    </div>
+                        </div>
+                    </div>
+                    
+                    </div>
+                </div>
+            </div>
+        </section></main>
+    <footer></footer>
+</body>
+</html>
